@@ -1,0 +1,63 @@
+udi apt install whois
+  151  sudo apt install whois
+  152  whois google
+  153  man whois
+  154  whois google.com
+  155  whois youtube
+  156  ip ping google.com
+  157  ping google.com
+  158  whois 142.251.43.206
+  159  sudo apt install map -y
+  160  sudo apt install nmap -y
+  161  ip address
+  162  ip a
+  163  whois 10.10.1.53
+  164  sudo nmap -A 10.10.1.53
+  165  sudo nmap -A 192.168.0.108
+  166  nano cnlab1.md
+  167  pwd
+  168  ls
+  169  nano cnlab1.md
+  170  man nmap
+  171  sudo apt install tcpdump
+  172  sudo tcpdump -A tcp
+  173  source myenv/bin/activate
+  174  pip install scikit-learn
+  175  sudo apt install ifconfig
+  176  ifconfig
+  177  sudo iftop -i enp1s0 
+  178  sudo apt install iftop
+  179  sudo iftop -i enp1s0 
+  180  ping 8.8.8.8
+  181  man ping
+  182  ping -c 8.8.8.8
+  183  ifconfig
+  184  ip a
+  185  ping 10.10.1.66
+  186  traceroute google.com
+  187  mtr google.com
+  188  man netstat
+  189  netstat -t
+  190  whois google.com
+  191  nslookup google.com
+  192  sudo nmap -A 10.10.1.66
+  193  sudo nmap -A 10.10.1.81
+  194  man nmap
+  195  tcpdumb
+  196  sudo tcpdump
+  197  cnlab venv
+  198  speed cnlab
+  199  venv cnlab
+  200  python3 -m venv cnlab
+  201  source .venv/bin/activate
+  202  source .cnlab/bin/activate
+  203  source cnlab/bin/activate
+  204  speedtest-cli
+  205  sudo apt  install speedtest-cli ~
+  206  sudo apt  install speedtest-cli 
+  207  sudo apt install wireshark
+  208  nano exp1.md
+  209  history
+ifconfig
+  210  wireshark
+  211  sudo wireshark
